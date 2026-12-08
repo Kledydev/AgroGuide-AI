@@ -218,8 +218,9 @@ Los documentos de `docs/ejemplos/` sirven para probar el RAG. Puedes subirlos ta
 3. `GeminiEmbedder` genera vectores de 1536 dimensiones.
 4. Qdrant guarda cada fragmento con su `meta_data` y el `user_id` del propietario.
 5. La tool `buscar_documentos` intenta, en orden:
-   - filtros de país + región + cultivo,
+   - país + región + cultivo,
    - país + región,
+   - país + cultivo,
    - solo país,
    - búsqueda general.
 6. Si no hay coincidencias, devuelve un mensaje explícito para que el agente no invente datos.

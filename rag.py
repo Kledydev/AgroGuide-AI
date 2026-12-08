@@ -51,14 +51,28 @@ def crear_buscar_documentos(vector_db: Qdrant):
         if cultivo:
             base["cultivo"] = cultivo
 
-        intentos: List[Dict[str, Any]] = []
+        candidatos: List[Dict[str, Any]] = []
         if base:
-            intentos.append(dict(base))
-            if region:
-                intentos.append({k: v for k, v in base.items() if k != "region"})
-            if cultivo:
-                intentos.append({k: v for k, v in base.items() if k != "cultivo"})
-        intentos.append({})
+            candidatos.append(dict(base))
+            sin_cultivo = {k: v for k, v in base.items() if k != "cultivo"}
+            sin_region = {k: v for k, v in base.items() if k != "region"}
+            if sin_cultivo != base:
+                candidatos.append(sin_cultivo)
+            if sin_region != base:
+                candidatos.append(sin_region)
+            if "pais" in base:
+                candidatos.append({"pais": base["pais"]})
+        candidatos.append({})
+
+        # Deduplica conservando el orden: pais+region+cultivo -> pais+region ->
+        # pais+cultivo -> pais -> busqueda general.
+        intentos: List[Dict[str, Any]] = []
+        vistos_filtros = set()
+        for filtros in candidatos:
+            clave = tuple(sorted(filtros.items()))
+            if clave not in vistos_filtros:
+                vistos_filtros.add(clave)
+                intentos.append(filtros)
 
         vistos = set()
         encontrados: List[Document] = []
