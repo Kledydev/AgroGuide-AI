@@ -1,0 +1,13 @@
+# Dependencias de AgroGuide AI (versiones verificadas en el entorno de la practica)
+agno==3.3.0
+google-genai==3.7.0
+qdrant-client==1.20.0
+ddgs==9.16.1
+python-dotenv==1.2.4
+requests==2.34.2
+fastapi==0.165.2
+uvicorn==0.55.0
+python-multipart==0.0.34
+SQLAlchemy==2.1.10
+greenlet>=3.1,<4
+PyJWT>=2.10,<3

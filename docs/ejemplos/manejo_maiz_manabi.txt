@@ -1,0 +1,30 @@
+MANUAL DE MANEJO DEL CULTIVO DE MAIZ - PROVINCIA DE MANABI, ECUADOR
+Documento de ejemplo para demostrar el RAG de AgroGuide AI.
+
+1. CLIMA Y SIEMBRA
+Manabi presenta un clima tropical con una temporada de lluvias marcada. La siembra de maiz
+suele realizarse al inicio de las lluvias para aprovechar la humedad del suelo. En verano
+puede requerirse riego suplementario, especialmente en suelos de textura arenosa.
+
+2. REQUERIMIENTOS DE AGUA
+El cultivo de maiz necesita entre 500 y 800 mm de agua por ciclo, segun la variedad y la
+evapotranspiracion de la zona. El riego debe ajustarse a la humedad del suelo y no solo a un
+calendario fijo. Evita el encharcamiento porque favorece enfermedades radiculares.
+
+3. FERTILIZACION
+Antes de fertilizar, realiza un analisis de suelo para conocer el pH, la materia organica y
+los niveles de nitrogeno, fosforo y potasio. La dosis debe calcularse con un tecnico local
+a partir de ese analisis. Como practica general, incorpora materia organica y fracciona el
+nitrogeno durante el ciclo para reducir perdidas por lavado.
+
+4. PLAGAS Y ENFERMEDADES
+El gusano cogollero es una plaga frecuente. Se recomienda el monitoreo semanal, la rotacion
+de cultivos y el control biologico cuando sea posible. Antes de aplicar cualquier producto
+quimico, consulta a un tecnico agricola y respeta las etiquetas y los periodos de carencia.
+
+5. COSECHA
+La cosecha se realiza cuando el grano alcanza la madurez fisiologica y la humedad adecuada
+para el almacenamiento. Seca el grano hasta un nivel seguro y almacénalo en un lugar ventilado
+y libre de humedad para evitar hongos y plagas de almacen.
+
+Nota: este documento es un ejemplo academico y no sustituye la asistencia tecnica local.

@@ -1,0 +1,29 @@
+RIEGO Y CONSERVACION DE SUELOS - GUIA GENERAL
+Documento de ejemplo para demostrar el RAG de AgroGuide AI.
+
+1. PRINCIPIO BASICO
+El riego debe responder a la necesidad real del cultivo y a la capacidad de retencion de agua
+del suelo. Riega temprano en la manana o al final de la tarde para reducir la evaporacion.
+
+2. COMO DECIDIR CUANDO REGAR
+- Revisa la humedad a la profundidad de las raices.
+- Observa el estado del cultivo y el pronostico meteorologico.
+- Evita regar justo antes de lluvias previstas.
+- Prioriza un riego profundo y menos frecuente frente a riegos superficiales diarios.
+
+3. RIEGO POR GOTEO
+El riego por goteo reduce el consumo de agua y la proliferacion de malezas entre surcos.
+Requiere limpieza periodica de filtros y revision de la presion para mantener la uniformidad.
+
+4. ASPERSION
+En aspersion, evita regar con viento fuerte para reducir perdidas por deriva y evaporacion.
+Controla la presion y el tamano de gota para no sellar la superficie del suelo.
+
+5. CONSERVACION DEL SUELO
+- Mantiene cobertura vegetal o mulch para proteger la superficie.
+- Realiza curvas de nivel o barreras vivas en terrenos con pendiente.
+- Incorpora materia organica y evita labranzas excesivas.
+- Rota cultivos para reducir la presion de plagas y mejorar la fertilidad.
+
+Nota: este documento es un ejemplo academico. Ajusta las practicas a las condiciones de tu
+finca con apoyo de un tecnico local.
